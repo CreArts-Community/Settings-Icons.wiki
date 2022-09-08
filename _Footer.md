@@ -1,1 +1,1 @@
-Test
+CreArts-Community © 2019-2022, licensed under MIT
